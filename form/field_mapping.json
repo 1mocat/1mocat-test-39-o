@@ -1,0 +1,37 @@
+{
+  "pdf_file": "fillable_form.pdf",
+  "mapped_fields": {
+    "full_name": {
+      "field_name": "Full Name",
+      "value": "Alex Johnson",
+      "source": "sample_application"
+    },
+    "email": {
+      "field_name": "Email",
+      "value": "alex.johnson@example.com",
+      "source": "sample_personal_info"
+    },
+    "address": {
+      "field_name": "Address",
+      "value": "123 Tech Lane, San Francisco, CA 94105",
+      "source": "sample_personal_info"
+    },
+    "gender": {
+      "field_name": "Gender",
+      "value": "Male",
+      "source": "sample_application"
+    }
+  },
+  "unmapped_fields": [
+    "newsletter_subscription",
+    "comments",
+    "terms_and_conditions"
+  ],
+  "total_mapped": 4,
+  "total_unmapped": 3,
+  "rag_stats": {
+    "documents_processed": 3,
+    "total_chars_processed": 1563,
+    "retrieval_method": "TF-IDF cosine similarity with regex-based extraction"
+  }
+}
